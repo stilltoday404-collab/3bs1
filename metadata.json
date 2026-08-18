@@ -1,0 +1,6 @@
+{
+  "name": "3BS Bags",
+  "description": "Modern e-commerce mobile application for 3BS Bags with pixel-perfect screens for Home, Categories, Product Details, Orders, Profile, Cart, and Authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
